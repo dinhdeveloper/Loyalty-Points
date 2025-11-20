@@ -3,8 +3,6 @@ import 'package:accumulate_points/shareds/button_action.dart';
 import 'package:flutter/material.dart';
 import 'package:accumulate_points/assets/assets.dart';
 
-import '../../shareds/common_glass_container.dart';
-
 Widget boxNotebooks() {
   return Padding(
     padding: const EdgeInsets.symmetric(horizontal: 25,vertical: 10),
@@ -33,7 +31,7 @@ Widget boxNotebooks() {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-                      "Notebooks",
+                      "Coffee Note",
                       style: TextStyle(fontFamily: Assets.SfProMedium, color: AppColors.colorText, fontWeight: FontWeight.w800, fontSize: 25,shadows: [
                         Shadow(
                         color: Colors.black12,
@@ -43,7 +41,7 @@ Widget boxNotebooks() {
                   ],),
                     ),
                     const Text(
-                      "Premium luxury notebooks made from stone paper.",
+                      "Good coffee isn’t just a drink — it’s the moment that wakes your mind and warms your soul.",
                       style: TextStyle(fontFamily: Assets.SfProLight, color: AppColors.colorText, fontWeight: FontWeight.w400, fontSize: 14, shadows: [
                         Shadow(
                           color: Colors.black12,
@@ -80,7 +78,7 @@ Widget boxNotebooks() {
                 child: RotatedBox(
                   quarterTurns: 3,
                   child: Text(
-                    "Notebooks",
+                    "Coffees",
                     textAlign: TextAlign.center,
                     style: TextStyle(fontFamily: Assets.SfProMedium, color: AppColors.colorText, fontWeight: FontWeight.w600, fontSize: 16,shadows: [
                       Shadow(

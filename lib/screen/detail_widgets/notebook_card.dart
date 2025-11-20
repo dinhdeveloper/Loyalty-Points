@@ -21,8 +21,8 @@ class NotebookStack extends StatelessWidget {
           child: const NotebookCard(
             width: 170, height: 240,
             baseColor: Color(0xffe9e8e4), dotColor: Colors.black54,
-            textColor: Color(0xffb38b2d), title: 'NOTEBOOK',
-            subtitle: 'MOCKUP SET VOL.3', embossText: 'NOTEBOOK',
+            textColor: Color(0xffb38b2d), title: 'COFFEE',
+            subtitle: 'MOCKUP SET VOL.3', embossText: 'COFFEE',
             shadowColor: Colors.black26,
           ),
         ),
@@ -37,7 +37,7 @@ class NotebookStack extends StatelessWidget {
             width: 170, height: 240,
             baseColor: blueColor, dotColor: Colors.white, //Color(0xff213247)
             textColor: const Color(0xffd5b35f),
-            title: 'NOTEBOOK', subtitle: 'MOCKUP SET VOL.3',
+            title: 'COFFEE', subtitle: 'MOCKUP SET VOL.3',
             embossText: 'POCKET', shadowColor: Colors.black38,
           ),
         ),

@@ -11,18 +11,26 @@ class SearchScreen extends StatelessWidget {
   const SearchScreen({super.key});
 
   final List<Map<String, dynamic>> recentSearches = const [
-    {"query": "Tiểu thuyết trinh thám", "count": "128"},
-    {"query": "Sách kinh tế", "count": "56"},
-    {"query": "Truyện ngắn", "count": "89"},
+    {"query": "Turkish Coffee", "count": "128"},
+    {"query": "Vietnamese Coffee", "count": "56"},
+    {"query": "Irish Coffee", "count": "89"},
   ];
 
   final List<Map<String, dynamic>> popularCategories = const [
-    {"name": "Trinh Thám", "books": "1.2K"},
-    {"name": "Kinh Tế", "books": "890"},
-    {"name": "Văn Học", "books": "2.1K"},
-    {"name": "Khoa Học", "books": "456"},
-    {"name": "Tâm Lý", "books": "678"},
-    {"name": "Lịch Sử", "books": "543"},
+    {"name": "Espresso", "books": "1.2K"},
+    {"name": "Americano", "books": "890"},
+    {"name": "Cappuccino", "books": "2.1K"},
+    {"name": "Latte", "books": "456"},
+    {"name": "Flat White", "books": "678"},
+    {"name": "Macchiato", "books": "543"},
+    {"name": "Affogato", "books": "124"},
+    {"name": "Cortado", "books": "256"},
+    {"name": "Ristretto", "books": "574"},
+    {"name": "Iced Coffee", "books": "232"},
+    {"name": "Cold Brew", "books": "501"},
+    {"name": "Frappé", "books": "245"},
+    {"name": "Doppio", "books": "987"},
+    {"name": "Mocha", "books": "122"},
   ];
 
   @override
@@ -77,7 +85,7 @@ class SearchScreen extends StatelessWidget {
                 child: TextField(
                   style: TextStyle(color: AppColors.colorText, fontSize: 15, fontFamily: Assets.SfProRegular),
                   decoration: InputDecoration(
-                    hintText: 'Tìm sách, tác giả, thể loại...',
+                    hintText: 'Search coffee...',
                     hintStyle: TextStyle(color: AppColors.colorText.withOpacity(0.8), fontFamily: Assets.SfProRegular),
                     border: InputBorder.none,
                     contentPadding: const EdgeInsets.symmetric(vertical: 15),
@@ -108,7 +116,7 @@ class SearchScreen extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 10),
           child: Text(
-            'Tìm kiếm gần đây',
+            'Recent search history',
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.colorText, fontFamily: Assets.SfProMedium),
           ),
         ),
@@ -138,7 +146,7 @@ class SearchScreen extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.only(bottom: 10),
           child: CommonGlass(
-            radius: 10, blur: 10,
+            radius: 10, blur: 15,
             width: MediaQuery.of(context).size.width,
             height: 60,
             child: Container(
@@ -175,14 +183,15 @@ class SearchScreen extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 10),
+            padding: const EdgeInsets.only(left: 10,right: 10,bottom: 5),
             child: Text(
-              'Thể loại phổ biến',
+              'Trending genres',
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.colorText, fontFamily: Assets.SfProMedium),
             ),
           ),
           Flexible(
             child: GridView.builder(
+              padding: const EdgeInsets.only(top: 15,bottom: 100),
               gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                 crossAxisCount: 2,
                 crossAxisSpacing: 15,
@@ -217,7 +226,8 @@ class SearchScreen extends StatelessWidget {
           _handleCategoryTap(category['name']);
         },
         child: CommonGlass(
-          blur: 5,
+          blur: 15,
+          colorBlur: Colors.white.withOpacity(0.1),
           child: Center(
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 15),

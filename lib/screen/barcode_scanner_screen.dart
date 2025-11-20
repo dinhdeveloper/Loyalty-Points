@@ -200,7 +200,7 @@ class _BarcodeScannerScreenState extends State<BarcodeScannerScreen> {
           const SizedBox(height: 40),
 
           Text("Quét Barcode để tích điểm thành viên nhé.",textAlign: TextAlign.center,style: TextStyle(
-            color: Colors.white, fontFamily: Assets.SfProRegular
+            color: AppColors.colorText, fontFamily: Assets.SfProRegular
           )),
 
           const SizedBox(height: 40),
@@ -222,9 +222,9 @@ class _BarcodeScannerScreenState extends State<BarcodeScannerScreen> {
       data: scannedBarcode!,
       width: 200,
       height: 80,
-      color: Colors.white,
+      color: AppColors.colorText,
       textPadding: 7,
-      style: TextStyle(color: Colors.white, fontFamily: Assets.SfProRegular),
+      style: TextStyle(color: AppColors.colorText, fontFamily: Assets.SfProRegular),
     );
   }
 
@@ -238,11 +238,11 @@ class _BarcodeScannerScreenState extends State<BarcodeScannerScreen> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              CircularProgressIndicator(color: Colors.white),
+              CircularProgressIndicator(color: AppColors.colorText),
               SizedBox(height: 16),
               Text(
                 'Đang kiểm tra quyền...',
-                style: TextStyle(color: Colors.white),
+                style: TextStyle(color: AppColors.colorText),
               ),
             ],
           ),

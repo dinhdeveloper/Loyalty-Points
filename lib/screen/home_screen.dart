@@ -57,7 +57,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                     TextSpan(
-                      text: "Notebook's",
+                      text: "Coffee for you",
                       style: TextStyle(
                         fontFamily: Assets.SfProMedium,
                         color: AppColors.colorText, fontSize: 38,
@@ -75,6 +75,8 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
 
+          const SizedBox(height: 10),
+
           boxNotebooks(),
 
           const SizedBox(height: 10),
@@ -89,8 +91,8 @@ class _HomeScreenState extends State<HomeScreen> {
           ///tab top
           Padding(
             padding: const EdgeInsets.only(top: 20,left: 25),
-            child: Text("Danh sách sản phẩm",style:  TextStyle(fontFamily: Assets.SfProMedium,color: Colors.white,
-                fontSize: 16,shadows: [ Shadow(
+            child: Text("Types Of Coffee",style:  TextStyle(fontFamily: Assets.SfProMedium,color: AppColors.colorText,
+                fontSize: 18,shadows: [ Shadow(
                 color: Colors.black26, offset: Offset(0, 1), blurRadius: 1,
               ),
             ])),
@@ -168,11 +170,11 @@ class _ImagePagerState extends State<ImagePager> with SingleTickerProviderStateM
   late Animation<double> _animation;
 
   final List<String> images = [
-    Assets.imgNotebook1,
-    Assets.imgNotebook2,
-    Assets.imgNotebook3,
-    Assets.imgNotebook4,
-    Assets.imgNotebook5,
+    Assets.imgCoffee1,
+    Assets.imgCoffee2,
+    Assets.imgCoffee3,
+    Assets.imgCoffee4,
+    Assets.imgCoffee5,
   ];
 
   @override

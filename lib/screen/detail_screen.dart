@@ -163,7 +163,7 @@ class _DetailScreenState extends State<DetailScreen> with SingleTickerProviderSt
         extendBody: true,
         backgroundColor: Colors.transparent,
         body: Column(mainAxisSize:MainAxisSize.min, children: [
-          appbarDetail(context, title: "Detail Product", isShowCart: true),
+          appbarDetail(context, title: "Coffee Detail", isShowCart: true),
           Expanded(
             child: Padding(
               padding: const EdgeInsets.only(right: 15,left: 15),
@@ -190,7 +190,7 @@ class _DetailScreenState extends State<DetailScreen> with SingleTickerProviderSt
                           );
                         },
                         child: Text(
-                          "Customize",
+                          "Coffee Robusta",
                           style: TextStyle(
                               fontFamily: Assets.SfProMedium,
                               color: Colors.white,
@@ -216,12 +216,12 @@ class _DetailScreenState extends State<DetailScreen> with SingleTickerProviderSt
                           );
                         },
                         child: Text(
-                          "You's Notebooks here",
+                          "Known for its gentle aroma, smooth taste, and signature mild acidity. Grown in high-altitude regions and priced higher than other varieties.",
                           style: TextStyle(
                               fontFamily: Assets.SfProLight,
                               color: Colors.white,
                               fontWeight: FontWeight.w400,
-                              fontSize: 21),
+                              fontSize: 16),
                         ),
                       ),
                       const SizedBox(height: 50),
@@ -287,14 +287,6 @@ class _DetailScreenState extends State<DetailScreen> with SingleTickerProviderSt
                               ],
                             ),
                             const SizedBox(height: 20),
-                            Text(
-                              "The animation now feels more like a natural flow rather than separate mechanical movements, with elements gently sliding, scaling, and fading in a coordinated dance rather than stiff sequential appearances.The animation now feels more like a natural flow rather than separate mechanical movements, with elements gently sliding, scaling, and fading in a coordinated dance rather than stiff sequential appearances.",
-                              style: TextStyle(
-                                  fontFamily: Assets.SfProLight,
-                                  color: Colors.black,
-                                  fontWeight: FontWeight.w400,
-                                  fontSize: 15),
-                            ),
                           ],
                         ),
                       ),

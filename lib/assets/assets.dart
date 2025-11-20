@@ -11,11 +11,23 @@ class Assets{
   static const String img_person = 'assets/images/person.jpg';
   static const String imgQrCode = 'assets/images/imgQrCode.png';
   static const String imgBG = 'assets/images/bg2.jpg';
+  static const String imgBG1 = 'assets/images/imgBG1.jpg';
   static const String imgScanLine = 'assets/images/scanline.svg';
   static const String imgHouse = 'assets/images/img_house.svg';
+  static const String imgBackground2 = 'assets/images/background_2.jpg';
   static const String imgNotebook1 = 'assets/images/notebook_1.jpg';
   static const String imgNotebook2 = 'assets/images/notebook_2.jpg';
   static const String imgNotebook3 = 'assets/images/notebook_3.jpg';
   static const String imgNotebook4 = 'assets/images/notebook_4.jpg';
   static const String imgNotebook5 = 'assets/images/notebook_5.jpg';
+  static const String imgCoffee1 = 'assets/images/coffee_1.jpg';
+  static const String imgCoffee2 = 'assets/images/coffee_2.jpg';
+  static const String imgCoffee3 = 'assets/images/coffee_3.jpg';
+  static const String imgCoffee4 = 'assets/images/coffee_4.jpg';
+  static const String imgCoffee5 = 'assets/images/coffee_5.jpg';
+  static const String imgCoffeeHome = 'assets/images/icon_coffee_home.jpg';
+  static const String imgCoffeeItem = 'assets/images/imgCoffeeItem.jpg';
+  static const String imgCoffeeItem1 = 'assets/images/imgCoffeeItem1.jpg';
+  static const String imgCoffeeItem2 = 'assets/images/imgCoffeeItem2.jpg';
+  static const String bgCoffee = 'assets/images/bgCoffee.jpg';
 }

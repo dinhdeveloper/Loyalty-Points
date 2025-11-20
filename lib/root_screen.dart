@@ -31,17 +31,9 @@ class _RootScreenState extends State<RootScreen> {
     ];
 
     return Container(
-      // decoration: BoxDecoration(
-      //   image: DecorationImage(
-      //     image: CachedNetworkImageProvider(
-      //       'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200',
-      //     ),
-      //     fit: BoxFit.cover,
-      //   ),
-      // ),
       decoration: BoxDecoration(
         image: DecorationImage(
-          image: AssetImage(Assets.imgBG), // dùng asset
+          image: AssetImage(Assets.imgBG1),
           fit: BoxFit.cover,
         ),
       ),

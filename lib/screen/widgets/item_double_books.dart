@@ -46,35 +46,13 @@ Widget doubleBooks(BuildContext context, int indexLocation) {
                     ),
                   ),
 
-                  // --- quyển sổ (được đẩy lên y như cũ) ---
                   Positioned.fill(
                     child: Align(
                       alignment: Alignment.topCenter,
                       child: Transform.translate(
-                        offset: const Offset(0, -25), // giữ y như code cũ
-                        child: Container(
-                          width: 80,
-                          height: 100,
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFCFBA95),
-                            borderRadius: BorderRadius.circular(10),
-                            boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 4, offset: Offset(2, 2))],
-                          ),
-                          child: Stack(
-                            children: [
-                              Positioned(
-                                left: 6,
-                                top: 8,
-                                bottom: 8,
-                                child: Container(
-                                  width: 3,
-                                  decoration: BoxDecoration(color: Colors.grey.shade700, borderRadius: BorderRadius.circular(3)),
-                                ),
-                              ),
-                              Positioned.fill(left: 15, child: CustomPaint(painter: NotebookLinePainter())),
-                            ],
-                          ),
-                        ),
+                        offset: const Offset(0, -25),
+                        child: ClipRRect(
+                          borderRadius: BorderRadius.circular(5),child: Image.asset(Assets.imgCoffeeItem1, width: 80, height: 100, fit: BoxFit.cover)),
                       ),
                     ),
                   ),
@@ -87,7 +65,7 @@ Widget doubleBooks(BuildContext context, int indexLocation) {
                     child: const Align(
                       alignment: Alignment.center,
                       child: Text(
-                        "Tony Buổi Sáng",
+                        "Coffee Arabica Bag",
                         style: TextStyle(
                           fontFamily: Assets.SfProMedium,
                           color: AppColors.colorText,
@@ -105,7 +83,7 @@ Widget doubleBooks(BuildContext context, int indexLocation) {
                     child: Align(
                       alignment: Alignment.center,
                       child: Text(
-                        "240.000 VNĐ",
+                        "1.240.000 VNĐ",
                         style: TextStyle(
                           fontFamily: Assets.SfProMedium,
                           color: AppColors.colorText.withOpacity(0.8),
@@ -151,30 +129,9 @@ Widget doubleBooks(BuildContext context, int indexLocation) {
                     child: Align(
                       alignment: Alignment.topCenter,
                       child: Transform.translate(
-                        offset: const Offset(0, -25), // giữ y như code cũ
-                        child: Container(
-                          width: 80,
-                          height: 100,
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFA8A7A2),
-                            borderRadius: BorderRadius.circular(10),
-                            boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 4, offset: Offset(2, 2))],
-                          ),
-                          child: Stack(
-                            children: [
-                              Positioned(
-                                left: 6,
-                                top: 8,
-                                bottom: 8,
-                                child: Container(
-                                  width: 3,
-                                  decoration: BoxDecoration(color: Colors.grey.shade700, borderRadius: BorderRadius.circular(3)),
-                                ),
-                              ),
-                              Positioned.fill(left: 15, child: CustomPaint(painter: NotebookLinePainter())),
-                            ],
-                          ),
-                        ),
+                        offset: const Offset(0, -25),
+                        child: ClipRRect(
+                            borderRadius: BorderRadius.circular(5),child: Image.asset(Assets.imgCoffeeItem, width: 80, height: 100, fit: BoxFit.cover)),
                       ),
                     ),
                   ),
@@ -187,7 +144,7 @@ Widget doubleBooks(BuildContext context, int indexLocation) {
                     child: const Align(
                       alignment: Alignment.center,
                       child: Text(
-                        "Đắc Nhân Tâm",
+                        "Coffee Culi Bag",
                         style: TextStyle(
                           fontFamily: Assets.SfProMedium,
                           color: AppColors.colorText,
@@ -205,7 +162,7 @@ Widget doubleBooks(BuildContext context, int indexLocation) {
                     child: Align(
                       alignment: Alignment.center,
                       child: Text(
-                        "130.000 VNĐ",
+                        "1.130.000 VNĐ",
                         style: TextStyle(
                           fontFamily: Assets.SfProMedium,
                           color: AppColors.colorText.withOpacity(0.8),

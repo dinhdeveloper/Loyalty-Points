@@ -9,13 +9,12 @@ class MenuScreen extends StatelessWidget {
   const MenuScreen({super.key});
 
   final List<Map<String, dynamic>> menuItems = const [
-    {"title": "Sách Mới", "icon": Icons.new_releases, "color": Color(0xFF4facfe)},
-    {"title": "Bán Chạy", "icon": Icons.trending_up, "color": Color(0xFF00f2fe)},
-    {"title": "Khuyến Mãi", "icon": Icons.local_offer, "color": Color(0xFF667eea)},
-    {"title": "Thể Loại", "icon": Icons.category, "color": Color(0xFF764ba2)},
-    {"title": "Tác Giả", "icon": Icons.person, "color": Color(0xFFf093fb)},
-    {"title": "Yêu Thích", "icon": Icons.favorite, "color": Color(0xFFf5576c)},
-    {"title": "Lịch Sử", "icon": Icons.history, "color": Color(0xfff1a502)},
+    {"title": "Arabica", "icon": Icons.new_releases, "color": Color(0xFF4facfe)},
+    {"title": "Robusta", "icon": Icons.trending_up, "color": Color(0xFF00f2fe)},
+    {"title": "Liberica", "icon": Icons.local_offer, "color": Color(0xFF667eea)},
+    {"title": "Excelsa", "icon": Icons.category, "color": Color(0xFF764ba2)},
+    {"title": "Single Origin", "icon": Icons.person, "color": Color(0xFFf093fb)},
+    {"title": "Blend", "icon": Icons.favorite, "color": Color(0xFFf5576c)},
   ];
 
   @override
@@ -30,7 +29,7 @@ class MenuScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 10),
             child: Text(
-              'BookStore Menu',
+              'Coffee Store Menu',
               style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: AppColors.colorText, fontFamily: Assets.SfProMedium),
             ),
           ),
@@ -38,7 +37,7 @@ class MenuScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 10),
             child: Text(
-              'Khám phá thế giới sách',
+              'Dive into the world of coffee',
               style: TextStyle(fontSize: 14, color: AppColors.colorText.withOpacity(0.7), fontFamily: Assets.SfProRegular),
             ),
           ),
@@ -84,7 +83,7 @@ class MenuScreen extends StatelessWidget {
           _handleMenuItemTap(context, title);
         },
         child: CommonGlass(
-          radius: 10, blur: 10,
+          radius: 10, blur: 15,
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
