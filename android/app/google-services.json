@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960236951992",
+    "project_id": "accumulate-points",
+    "storage_bucket": "accumulate-points.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960236951992:android:560c62d03be7d2b1c4174d",
+        "android_client_info": {
+          "package_name": "com.dinhtc.points.accumulate_points"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUAIe7F4A4LvizgXIb6mmslqIemM51als"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
